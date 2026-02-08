@@ -1,0 +1,59 @@
+body{
+  background:#ffe6e9;
+  font-family:"Quicksand",sans-serif;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+}
+
+.container{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  text-align:center;
+}
+
+.question{
+  font-size:3rem;
+  margin:20px 0;
+}
+
+.button-container{
+  position:relative;
+  height:100px;
+}
+
+.btn{
+  position:absolute;
+  padding:12px 25px;
+  border:none;
+  border-radius:40px;
+  background:#ff6b81;
+  color:white;
+  font-size:18px;
+  cursor:pointer;
+}
+
+.yes-btn{ left:40px; }
+.no-btn{ right:40px; }
+
+.result-container{
+  display:none;
+}
+
+.gif-result{
+  width:280px;
+  border-radius:12px;
+}
+
+.cssload-main{
+  display:none;
+  font-size:40px;
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+}
